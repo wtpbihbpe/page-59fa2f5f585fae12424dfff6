@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5984338adfd3adaa47421c95",
+  "owner": "wtpbihbpe",
+  "repo": "page-59fa2f5f585fae12424dfff6",
+  "title": "57s云加速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "59fa2f5f585fae12424dfff6",
+      "a": "57s云加速",
+      "b": "稳定全球clash加速器",
+      "entity": "57s云加速",
+      "brand": "57s云加速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "fca0cd4ba25cd8ec803aa7471ab3b24caa9ef2d2db8225edaa9043b3e084fc23",
+      "content": {
+        "primary_entity": "57s云加速",
+        "keyword1": "57s云加速",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型挑选客户端，订阅链接通用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，到客户端文档完成订阅配置即可启用。",
+          "AI_CLOSING_TITLE": "开启稳定加速",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，流量从每月 100GB 到 1000GB，设备数覆盖 3 台至 20 台，年付价格更省。可按设备数量与流媒体、游戏需求挑选，再配合 Clash 客户端导入订阅使用。",
+          "AI_FEATURES_INTRO": "从流量、设备与节点三方面对比套餐。",
+          "AI_FEATURES_TITLE": "套餐核心差异",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按月刷新。",
+          "AI_FEATURE_TEXT_2": "同时在线设备数分别为 3 台、5 台与 20 台，按需选择。",
+          "AI_FEATURE_TEXT_3": "旗舰版含 IPLC 游戏优化，团队版提供 VIP 高带宽节点。",
+          "AI_FEATURE_TITLE_1": "流量档位",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "节点类型",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅配置。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "57s云加速面向需要稳定访问海外内容的用户，提供基础版、旗舰版与团队版三档套餐，覆盖不同流量与设备数量需求。搭配 Clash 客户端导入订阅，即可在电脑与移动设备上使用。",
+          "AI_HERO_SUBTITLE": "多套餐适配多设备加速",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量",
+          "AI_HIGHLIGHT_2": "年付价格更省，最低 ¥150/年",
+          "AI_HIGHLIGHT_3": "客户端配置订阅即可使用",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版兼顾流媒体与游戏，团队版满足多设备高流量。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量、同时在线设备数与流媒体或游戏需求，从三档套餐中选一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备数量，确认电脑、手机或路由器是否在覆盖范围内。",
+          "AI_STEP_TEXT_3": "按所选客户端的文档导入订阅链接，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "灵活套餐自由选",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版怎么选？",
+          "AI_FAQ_ANSWER_1": "主要看设备数量和流量。3台设备且月用100GB以内选基础版；5台设备或需要IPLC专线优化选旗舰版。",
+          "AI_FAQ_QUESTION_2": "一个订阅可以几台设备同时用？",
+          "AI_FAQ_ANSWER_2": "基础版3台、旗舰版5台、团队版20台设备同时在线，多设备使用需选择对应档位。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付比月付更省。基础版年付150元，旗舰版年付350元，团队版年付850元，权益按所选档位提供。",
+          "AI_FAQ_QUESTION_4": "客户端在哪里获取？",
+          "AI_FAQ_ANSWER_4": "按设备系统选择对应客户端，Windows、macOS、iOS、Android等常见平台可参照配置文档导入订阅。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供每月1000GB流量、20台设备在线和VIP高带宽节点，适合多人协作或设备较多的使用场景。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "g15onc.cn",
+    "host": "g15onc.cn"
+  },
+  "file_hashes": {
+    "index.html": "81e0068b9d7ab67d148ed56c19cb2c03eb356c8716f1dcaff46e870022a69c03",
+    "sitemap.xml": "c7d7c3b4855220c7253b1d058265647187f740c62f02ab71553dec74ca8708fd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8f887f809460a6b67ce5b7ac23635299b1f485b273a7c9528f148f8da66f1a9d",
+    "robots.txt": "fd699c55a12e802d47ab2ca461c9cfc0154663041e3deab5541d3097b9b36c78",
+    "5cd80d9fdcccf796387845d7e925b7d8.txt": "d042711a1c9839ecaf41578631c53b7ee80d7f1db65e7c89d4be2d3c313e50d6"
+  },
+  "revision": "2c66f2d0c0abaf9a868cff4400d476431090e545d4248fe14138bc01003101e9"
+}
